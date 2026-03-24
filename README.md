@@ -44,4 +44,4 @@ Para garantizar una interfaz ligera, accesible y "above the fold" (sin necesidad
 2. Acceder a `index.php` para el flujo de usuario.
 3. Acceder a `manager.php` con la clave `admin123` para la gestión de incidentes.
 
-**Desarrollado para la Investigación de Cátedra - Universidad Modular Abierta (UMA)**
+**Desarrollado para la materia: Gestión de Tecnologías de la Información - Universidad Modular Abierta Santa Ana**
